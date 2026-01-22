@@ -1,0 +1,8 @@
+{
+    "noto serif devanagari": {
+        "normal": "C:\\xampp\\htdocs\\epaper\\application\\third_party\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_serif_devanagari_normal_dd614dbbed2f7279f12ddde925859a95",
+        "600": "C:\\xampp\\htdocs\\epaper\\application\\third_party\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_serif_devanagari_600_c48a89e01f61727fb6ef2b2b74659326",
+        "bold": "C:\\xampp\\htdocs\\epaper\\application\\third_party\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/noto_serif_devanagari_bold_980dc2dcb37f1b33e821bc6107e528b8",
+        "900": "noto_serif_devanagari_900_504eb7a59bfb0a3c04b8a324f6eafbb9"
+    }
+}
